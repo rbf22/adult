@@ -1,0 +1,83 @@
+[build-system]
+requires = ["maturin>=1.5,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "axiom"
+version = "0.1.0"
+description = "A modular Bayesian Design of Experiments engine with Rust acceleration and MCP server"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+readme = "README.md"
+keywords = ["bayesian-optimization", "design-of-experiments", "mcp", "rust"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Rust",
+    "Topic :: Scientific/Engineering",
+]
+
+dependencies = [
+    "pydantic>=2.7",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "scikit-learn>=1.4",
+    "gpytorch>=1.11",
+    "polars>=0.20",
+]
+
+[project.optional-dependencies]
+torch = ["torch>=2.2", "botorch>=0.9"]
+clustering = ["scikit-learn-extra>=0.3"]
+encoders-chem = ["scikit-fingerprints>=1.0", "rdkit>=2024.3"]
+encoders-bio = ["transformers>=4.40", "tokenizers>=0.19"]
+encoders-seq = []
+onnx = ["onnx>=1.16", "onnxruntime>=1.18", "skl2onnx>=1.17"]
+insights = ["shap>=0.45"]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+mcp = ["mcp>=0.9"]
+visualization = ["matplotlib>=3.8"]
+tracking = ["mlflow>=2.12"]
+tracking-wandb = ["wandb>=0.16"]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.4",
+    "mypy>=1.10",
+    "maturin>=1.5",
+    "httpx>=0.27",
+    "matplotlib>=3.8",
+]
+
+[project.urls]
+Repository = "https://github.com/example/axiom"
+
+[project.scripts]
+axiom = "axiom.cli:main"
+
+[tool.maturin]
+python-source = "src"
+module-name = "axiom._rust"
+manifest-path = "crates/axiom-py/Cargo.toml"
+features = ["pyo3/extension-module"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

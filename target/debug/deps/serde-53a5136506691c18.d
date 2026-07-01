@@ -1,0 +1,14 @@
+/Users/robert_fenwick/SWE/adult/target/debug/deps/serde-53a5136506691c18.d: /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/robert_fenwick/SWE/adult/target/debug/build/serde-ed08bfe39a842e93/out/private.rs
+
+/Users/robert_fenwick/SWE/adult/target/debug/deps/libserde-53a5136506691c18.rlib: /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/robert_fenwick/SWE/adult/target/debug/build/serde-ed08bfe39a842e93/out/private.rs
+
+/Users/robert_fenwick/SWE/adult/target/debug/deps/libserde-53a5136506691c18.rmeta: /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/robert_fenwick/SWE/adult/target/debug/build/serde-ed08bfe39a842e93/out/private.rs
+
+/Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/robert_fenwick/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/robert_fenwick/SWE/adult/target/debug/build/serde-ed08bfe39a842e93/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/robert_fenwick/SWE/adult/target/debug/build/serde-ed08bfe39a842e93/out

@@ -1,0 +1,167 @@
+"""axiom — Bayesian Design of Experiments engine."""
+
+__version__ = "0.1.0"
+
+from axiom.models import (
+    ParameterSpec,
+    ParamKind,
+    SearchSpaceConfig,
+    NumericalTarget,
+    BinaryTarget,
+    TargetMode,
+    TargetConfig,
+    ObjectiveConfig,
+    ObjectiveKind,
+    DesirabilityObjective,
+    DesirabilityValue,
+    ConstraintSpec,
+    ConstraintKind,
+    ConstraintOperator,
+    SurrogateConfig,
+    SurrogateKind,
+    RecommenderConfig,
+    RecommenderKind,
+    CampaignConfig,
+    CampaignState,
+    Measurement,
+    PendingExperiment,
+    CampaignSummary,
+)
+from axiom.engine import (
+    Campaign,
+    # Recommenders
+    RandomRecommender,
+    FPSRecommender,
+    BayesianRecommender,
+    ContinuousBayesianRecommender,
+    TwoPhaseMetaRecommender,
+    SequentialMetaRecommender,
+    # Surrogates
+    GPSurrogate,
+    RFSurrogate,
+    CustomSurrogate,
+    MultiTargetSurrogate,
+    # Convergence
+    ConvergenceDetector,
+    check_convergence,
+    # Insights
+    compute_feature_importance,
+    feature_importance_summary,
+    # ONNX
+    export_surrogate_to_onnx,
+    load_onnx_surrogate,
+    OnnxSurrogate,
+    # Visualization
+    plot_convergence,
+    plot_convergence_from_campaign,
+    plot_pareto_front,
+    plot_acquisition_landscape,
+    plot_feature_importance,
+    plot_measurements,
+    # Benchmarking
+    Branin,
+    Hartmann3,
+    Hartmann6,
+    Ackley,
+    Rosenbrock,
+    Sphere,
+    Rastrigin,
+    list_benchmarks,
+    get_benchmark,
+    benchmark_campaign,
+    # Multi-fidelity
+    FidelityLevel,
+    MultiFidelitySurrogate,
+    MultiFidelityRecommender,
+    run_multi_fidelity_campaign,
+    # Async batch
+    AsyncBatchRunner,
+    run_campaign_async,
+    # Tracking
+    Tracker,
+    CallbackTracker,
+    MLflowTracker,
+    WandBTracker,
+)
+
+__all__ = [
+    "__version__",
+    # Models
+    "Campaign",
+    "ParameterSpec",
+    "ParamKind",
+    "SearchSpaceConfig",
+    "NumericalTarget",
+    "BinaryTarget",
+    "TargetMode",
+    "TargetConfig",
+    "ObjectiveConfig",
+    "ObjectiveKind",
+    "DesirabilityObjective",
+    "DesirabilityValue",
+    "ConstraintSpec",
+    "ConstraintKind",
+    "ConstraintOperator",
+    "SurrogateConfig",
+    "SurrogateKind",
+    "RecommenderConfig",
+    "RecommenderKind",
+    "CampaignConfig",
+    "CampaignState",
+    "Measurement",
+    "PendingExperiment",
+    "CampaignSummary",
+    # Recommenders
+    "RandomRecommender",
+    "FPSRecommender",
+    "BayesianRecommender",
+    "ContinuousBayesianRecommender",
+    "TwoPhaseMetaRecommender",
+    "SequentialMetaRecommender",
+    # Surrogates
+    "GPSurrogate",
+    "RFSurrogate",
+    "CustomSurrogate",
+    "MultiTargetSurrogate",
+    # Convergence
+    "ConvergenceDetector",
+    "check_convergence",
+    # Insights
+    "compute_feature_importance",
+    "feature_importance_summary",
+    # ONNX
+    "export_surrogate_to_onnx",
+    "load_onnx_surrogate",
+    "OnnxSurrogate",
+    # Visualization
+    "plot_convergence",
+    "plot_convergence_from_campaign",
+    "plot_pareto_front",
+    "plot_acquisition_landscape",
+    "plot_feature_importance",
+    "plot_measurements",
+    # Benchmarking
+    "Branin",
+    "Hartmann3",
+    "Hartmann6",
+    "Ackley",
+    "Rosenbrock",
+    "Sphere",
+    "Rastrigin",
+    "list_benchmarks",
+    "get_benchmark",
+    "benchmark_campaign",
+    # Multi-fidelity
+    "FidelityLevel",
+    "MultiFidelitySurrogate",
+    "MultiFidelityRecommender",
+    "run_multi_fidelity_campaign",
+    # Async batch
+    "AsyncBatchRunner",
+    "run_campaign_async",
+    # Tracking
+    "Tracker",
+    "CallbackTracker",
+    "MLflowTracker",
+    "WandBTracker",
+]
